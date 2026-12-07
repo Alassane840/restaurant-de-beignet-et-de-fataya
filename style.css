@@ -1,0 +1,338 @@
+
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #40352e;
+    background: #fffdf8;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: #f6eadb;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo h2 {
+    color: #a85d29;
+    font-size: 24px;
+}
+
+.logo span {
+    font-size: 12px;
+    color: #755b47;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #40352e;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #c56c32;
+}
+
+.panier {
+    text-decoration: none;
+    background: #a85d29;
+    color: white;
+    padding: 12px 16px;
+    border-radius: 5px;
+}
+
+/* ACCUEIL */
+.accueil {
+    min-height: 480px;
+    background:
+    linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url("https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1400");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    color: white;
+}
+
+.accueil-texte {
+    max-width: 550px;
+}
+
+.accueil-texte span {
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.accueil-texte h1 {
+    font-size: 43px;
+    margin: 20px 0;
+    line-height: 1.3;
+}
+
+.accueil-texte p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* BOUTONS */
+.bouton {
+    display: inline-block;
+    padding: 14px 24px;
+    background: #b66a35;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.bouton:hover,
+.ajouter:hover {
+    background: #80451f;
+}
+
+/* PRESENTATION */
+.presentation {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.presentation h2 {
+    color: #a85d29;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+/* PRODUITS */
+.produits {
+    padding: 60px 8%;
+}
+
+.fond {
+    background: #f8efe5;
+}
+
+.titre {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.titre span {
+    color: #b66a35;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.titre h2 {
+    font-size: 30px;
+    margin-top: 12px;
+    color: #6c452d;
+}
+
+.cartes {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.carte {
+    width: 300px;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.carte:hover {
+    transform: translateY(-5px);
+}
+
+.carte img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.details {
+    padding: 20px;
+}
+
+.details h3 {
+    margin-bottom: 10px;
+}
+
+.details p {
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.details strong {
+    display: block;
+    color: #b66a35;
+    margin-bottom: 18px;
+}
+
+.ajouter {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #b66a35;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* COMMANDE */
+.commande {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+#liste-panier {
+    max-width: 600px;
+    margin: 25px auto;
+    line-height: 2;
+}
+
+#liste-panier button {
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.commande h3 {
+    margin: 20px 0;
+    color: #8c512b;
+}
+
+.formulaire {
+    max-width: 500px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 25px;
+    background: #f8efe5;
+    border-radius: 8px;
+}
+
+.formulaire input,
+.formulaire textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.formulaire textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+.commander {
+    font-size: 15px;
+}
+
+/* A PROPOS */
+.apropos {
+    text-align: center;
+    padding: 70px 12%;
+    background: #f8efe5;
+}
+
+.apropos h2 {
+    color: #a85d29;
+    margin-bottom: 20px;
+}
+
+.apropos p {
+    line-height: 1.9;
+    max-width: 750px;
+    margin: auto;
+}
+
+/* CONTACT */
+.contact {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.contact h2 {
+    color: #a85d29;
+    margin-bottom: 20px;
+}
+
+.contact p {
+    margin: 12px;
+}
+
+/* FOOTER */
+footer {
+    background: #70462d;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer h3 {
+    margin-bottom: 12px;
+}
+
+footer p {
+    margin: 8px;
+    font-size: 14px;
+}
+
+/* TELEPHONE */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .accueil {
+        min-height: 400px;
+    }
+
+    .accueil-texte h1 {
+        font-size: 30px;
+    }
+
+    .carte {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .produits {
+        padding: 45px 5%;
+    }
+}

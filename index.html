@@ -1,0 +1,213 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Délices Gourmands</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <h2>Délices Gourmands</h2>
+            <span>Le plaisir à chaque bouchée</span>
+        </div>
+
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#beignets">Beignets</a>
+            <a href="#fatayas">Fatayas</a>
+            <a href="#apropos">À propos</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a href="#commande" class="panier">
+            Mon panier 🛒 <span id="nombre">0</span>
+        </a>
+    </header>
+
+    <!-- ACCUEIL -->
+    <section class="accueil" id="accueil">
+        <div class="accueil-texte">
+            <span>BIENVENUE CHEZ DÉLICES GOURMANDS</span>
+
+            <h1>Le goût du bonheur dans chaque bouchée !</h1>
+
+            <p>
+                Découvrez nos délicieux beignets et fatayas
+                préparés avec amour et des ingrédients de qualité.
+            </p>
+
+            <a href="#produits" class="bouton">
+                Découvrir nos produits
+            </a>
+        </div>
+    </section>
+
+    <!-- PRESENTATION -->
+    <section class="presentation">
+        <h2>Nos gourmandises</h2>
+        <p>
+            Des produits savoureux, frais et préparés
+            pour satisfaire toutes vos envies.
+        </p>
+    </section>
+
+    <!-- BEIGNETS -->
+    <section class="produits" id="beignets">
+
+        <div class="titre">
+            <span>NOS SPÉCIALITÉS</span>
+            <h2>Nos délicieux beignets</h2>
+        </div>
+
+        <div class="cartes">
+
+            <article class="carte">
+                <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600"
+                     alt="Beignets sucrés">
+
+                <div class="details">
+                    <h3>Beignets sucrés</h3>
+                    <p>Moelleux et délicieux.</p>
+                    <strong>1 000 FCFA</strong>
+                    <button class="ajouter"
+                        data-name="Beignets sucrés"
+                        data-price="1000">
+                        Ajouter au panier
+                    </button>
+                </div>
+            </article>
+
+            <article class="carte">
+                <img src="Beignets dorés saupoudrés de sucre glace.png"
+                     alt="Beignets maison">
+                <div class="details">
+                    <h3>Beignets maison</h3>
+                    <p>Une douceur pour vos pauses.</p>
+                    <strong>1 500 FCFA</strong>
+                    <button class="ajouter"
+                        data-name="Beignets maison"
+                        data-price="1500">
+                        Ajouter au panier
+                    </button>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- FATAYAS -->
+    <section class="produits fond" id="fatayas">
+
+        <div class="titre">
+            <span>UN PUR RÉGAL</span>
+            <h2>Nos savoureux fatayas</h2>
+        </div>
+
+        <div class="cartes">
+
+            <article class="carte">
+                <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=600"
+                     alt="Fatayas à la viande">
+
+                <div class="details">
+                    <h3>Fatayas viande</h3>
+                    <p>Une farce généreuse et savoureuse.</p>
+                    <strong>500 FCFA</strong>
+                    <button class="ajouter"
+                        data-name="Fatayas viande"
+                        data-price="500">
+                        Ajouter au panier
+                    </button>
+                </div>
+            </article>
+
+            <article class="carte">
+                <img src="Fatayas dorées farcies sur lit de verdure.png"
+                     alt="Fatayas au poisson">
+
+                <div class="details">
+                    <h3>Fatayas poisson</h3>
+                    <p>Croustillants et délicieux.</p>
+                    <strong>500 FCFA</strong>
+                    <button class="ajouter"
+                        data-name="Fatayas poisson"
+                        data-price="500">
+                        Ajouter au panier
+                    </button>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- PANIER -->
+    <section class="commande" id="commande">
+
+        <div class="titre">
+            <span>VOTRE SÉLECTION</span>
+            <h2>Mon panier</h2>
+        </div>
+
+        <div id="liste-panier">
+            <p>Votre panier est vide.</p>
+        </div>
+
+        <h3>Total : <span id="total">0</span> FCFA</h3>
+
+        <div class="formulaire">
+            <h3>Informations de commande</h3>
+
+            <input type="text" id="nom"
+                placeholder="Votre nom" required>
+
+            <input type="tel" id="telephone"
+                placeholder="Votre numéro de téléphone" required>
+
+            <textarea id="adresse"
+                placeholder="Votre adresse de livraison"
+                required></textarea>
+
+            <button class="bouton commander" id="valider">
+                   commender sur whatsapp
+            </button>
+        </div>
+    </section>
+
+    <!-- A PROPOS -->
+    <section class="apropos" id="apropos">
+        <h2>À propos de nous</h2>
+
+        <p>
+            Délices Gourmands est une petite boutique
+            spécialisée dans la préparation de beignets
+            et de fatayas.
+
+            Notre priorité est de vous proposer des produits
+            savoureux, préparés avec soin et passion.
+        </p>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <h2>Contactez-nous</h2>
+        <p>Téléphone : 71 142 62 43</p>
+        <p>Adresse : Dakar, Sénégal</p>
+        <p>Nous serons ravis de recevoir vos commandes !</p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h3>Délices Gourmands</h3>
+        <p>Le plaisir à chaque bouchée.</p>
+        <p>© 2026 Délices Gourmands. Tous droits réservés.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
